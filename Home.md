@@ -1,7 +1,7 @@
 Welcome to the EPP604 wiki!
 
 Links:
-* [Syllabus](https://github.com/mestato/EPP531/blob/master/EPP531-2017syllabusv1.pdf)
+* [Syllabus](https://github.com/mestato/EPP604/blob/master/EPP604-2020syllabusv2.pdf)
 
 ## Schedule
 

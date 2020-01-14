@@ -50,13 +50,13 @@ Class – Ahmed
 NO CLASS
 
 ### April 7 
-Class – Kim
+Class – Stephen
 (Meg Out)
 
 ### April 14
-Class – Stephen
+Class – Ben
 
 ### April 21
-Class – Ben
+Class – Chen
 
 ### No Exam

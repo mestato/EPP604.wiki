@@ -13,7 +13,11 @@ To Dos:
 * Pick dates to present
 
 ### January 21
-Class – Presenter TBD
+Class – https://genome.cshlp.org/content/29/11/1836.short
+
+Identification and dynamic quantification of regulatory elements using total RNA
+
+(Meg and Jiali)
 
 ### January 28
 Class – Presenter TBD 

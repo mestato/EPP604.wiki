@@ -20,25 +20,25 @@ Identification and dynamic quantification of regulatory elements using total RNA
 (Meg and Jiali)
 
 ### January 28
-Class – Presenter TBD 
+Class – Aria
 
 ### February 4
-Class – Presenter TBD
+Class – Ahmed
 
 ### February 11
-Class – Presenter TBD
+Class – Stephen
 
 ### February 18
-Class – Presenter TBD
+Class – Ben
 
 ### February 25
-Class – Presenter TBD
+Class – Chen
 
 ### March 3
-Class – Presenter TBD
+Class – Aria
 
 ### March 10
-Class – Presenter TBD
+Class – Ahmed
 
 ### March 17
 SPRING BREAK
@@ -50,7 +50,7 @@ Class – Presenter TBD
 NO CLASS
 
 ### April 7 
-Class – Presenter TBD
+Class – Kim
 (Meg Out)
 
 ### April 14

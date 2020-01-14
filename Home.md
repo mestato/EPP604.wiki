@@ -35,16 +35,16 @@ Class – Ben
 Class – Chen
 
 ### March 3
-Class – Aria
+Class – Jiali
 
 ### March 10
-Class – Ahmed
+Class – Aria
 
 ### March 17
 SPRING BREAK
 
 ### March 24
-Class – Presenter TBD
+Class – Ahmed
 
 ### March 31
 NO CLASS
@@ -54,9 +54,9 @@ Class – Kim
 (Meg Out)
 
 ### April 14
-Class – Presenter TBD
+Class – Stephen
 
 ### April 21
-Class – Presenter TBD
+Class – Ben
 
 ### No Exam

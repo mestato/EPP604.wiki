@@ -3,6 +3,8 @@ Welcome to the EPP604 wiki!
 Links:
 * [Syllabus](https://github.com/mestato/EPP604/blob/master/EPP604-2020syllabusv2.pdf)
 
+March 31st, 2020 - Science Fair Judging! Worth 5 extra credit points (email kgwinn@utk.edu)
+
 ## Schedule
 
 ### January 14

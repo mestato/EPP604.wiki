@@ -1,5 +1,9 @@
 Welcome to the EPP604 wiki!
 
+
+Now meeting at 3:50pm.
+
+
 Links:
 * [Syllabus](https://github.com/mestato/EPP604/blob/master/EPP604-2020syllabusv2.pdf)
 

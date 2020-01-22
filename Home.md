@@ -24,7 +24,7 @@ Identification and dynamic quantification of regulatory elements using total RNA
 (Meg and Jiali)
 
 ### January 28
-Class – Aria
+Class – Wu et al. 2020. [The genetic mechanism of selfishness and altruism in parent-offspring coadaptation](https://advances.sciencemag.org/content/6/1/eaaw0070)Aria
 
 ### February 4
 Class – Ahmed

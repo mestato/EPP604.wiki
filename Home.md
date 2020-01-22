@@ -17,14 +17,10 @@ To Dos:
 * Pick dates to present
 
 ### January 21
-Class – https://genome.cshlp.org/content/29/11/1836.short
-
-Identification and dynamic quantification of regulatory elements using total RNA
-
-(Meg and Jiali)
+Class – Duttke et al. 2019 [Identification and dynamic quantification of regulatory elements using total RNA](https://genome.cshlp.org/content/29/11/1836.short) - Jiali and Meg
 
 ### January 28
-Class – Wu et al. 2020. [The genetic mechanism of selfishness and altruism in parent-offspring coadaptation](https://advances.sciencemag.org/content/6/1/eaaw0070)Aria
+Class – Wu et al. 2020. [The genetic mechanism of selfishness and altruism in parent-offspring coadaptation](https://advances.sciencemag.org/content/6/1/eaaw0070) - Aria
 
 ### February 4
 Class – Ahmed

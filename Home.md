@@ -23,7 +23,7 @@ Class – Duttke et al. 2019 [Identification and dynamic quantification of regul
 Class – Wu et al. 2020. [The genetic mechanism of selfishness and altruism in parent-offspring coadaptation](https://advances.sciencemag.org/content/6/1/eaaw0070) - Aria
 
 ### February 4
-Class – Ahmed
+Class – Lin et al. 2019. [Analysis of Soybean Long Non-coding RNAs Reveals a Subset of Small Peptide-Coding Transcripts](http://www.plantphysiol.org/content/early/2019/12/27/pp.19.01324) - Ahmed
 
 ### February 11
 Class – Stephen

@@ -26,7 +26,7 @@ Class – Wu et al. 2020. [The genetic mechanism of selfishness and altruism in 
 Class – Lin et al. 2019. [Analysis of Soybean Long Non-coding RNAs Reveals a Subset of Small Peptide-Coding Transcripts](http://www.plantphysiol.org/content/early/2019/12/27/pp.19.01324) - Ahmed
 
 ### February 11
-Class – Stephen
+Class –  Kleaveland et al. 2018 [A Network of Noncoding Regulatory RNAs Acts in the Mammalian Brain](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559361/) - Stephen
 
 ### February 18
 Class – Ben

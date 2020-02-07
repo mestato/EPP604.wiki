@@ -35,7 +35,7 @@ Class – Ben
 Class – Chen
 
 ### March 3
-Class – Jiali
+Class – Xia et al. 2019 [24-nt reproductive phasiRNAs are broadly present in angiosperms](https://www.nature.com/articles/s41467-019-08543-0) - Jiali
 
 ### March 10
 Class – Aria

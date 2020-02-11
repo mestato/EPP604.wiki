@@ -29,7 +29,7 @@ Class – Lin et al. 2019. [Analysis of Soybean Long Non-coding RNAs Reveals a S
 Class –  Kleaveland et al. 2018 [A Network of Noncoding Regulatory RNAs Acts in the Mammalian Brain](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559361/) - Stephen
 
 ### February 18
-Class – Ben
+Class – Nakayama et al. 2019 [Seasonal regulation of the lncRNA LDAIR modulates self-protective behaviours during the breeding season](https://www.nature.com/articles/s41559-019-0866-6) - Ben
 
 ### February 25
 Class – Chen

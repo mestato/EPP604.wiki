@@ -32,7 +32,7 @@ Class –  Kleaveland et al. 2018 [A Network of Noncoding Regulatory RNAs Acts i
 Class – Nakayama et al. 2019 [Seasonal regulation of the lncRNA LDAIR modulates self-protective behaviours during the breeding season](https://www.nature.com/articles/s41559-019-0866-6) - Ben
 
 ### February 25
-Class – Chen
+Class - Tang et al. 2018 [Integrated proteotranscriptomics of breast cancer reveals globally increased protein-mRNA concordance associated with subtypes and survival](https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-018-0602-x) – Chen
 
 ### March 3
 Class – Xia et al. 2019 [24-nt reproductive phasiRNAs are broadly present in angiosperms](https://www.nature.com/articles/s41467-019-08543-0) - Jiali

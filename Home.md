@@ -38,7 +38,7 @@ Class - Tang et al. 2018 [Integrated proteotranscriptomics of breast cancer reve
 Class – Xia et al. 2019 [24-nt reproductive phasiRNAs are broadly present in angiosperms](https://www.nature.com/articles/s41467-019-08543-0) - Jiali
 
 ### March 10
-Class – Aria
+Class – Porath et al. 2019 [RNA editing is abundant and correlates with task performance in a social bumblebee](https://www.nature.com/articles/s41467-019-09543-w) - Aria
 
 ### March 17
 SPRING BREAK

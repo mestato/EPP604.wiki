@@ -1,7 +1,7 @@
 Welcome to the EPP604 wiki!
 
 
-Now meeting at 3:50pm, online only:
+Now meeting at 3:55pm, online only:
 
 Join from PC, Mac, Linux, iOS or Android: [https://tennessee.zoom.us/j/4017029329](https://tennessee.zoom.us/j/4017029329)
 

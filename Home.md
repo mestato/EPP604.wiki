@@ -5,8 +5,9 @@ Now meeting at 3:50pm, online only:
 
 Join from PC, Mac, Linux, iOS or Android: [https://tennessee.zoom.us/j/4017029329](https://tennessee.zoom.us/j/4017029329)
 
-Or iPhone one-tap (US Toll):  +16468769923,4017029329#  or +13126266799,4017029329# 
 ```
+Or iPhone one-tap (US Toll):  +16468769923,4017029329#  or +13126266799,4017029329# 
+
 Or Telephone:
     Dial:
     +1 646 876 9923 (US Toll)

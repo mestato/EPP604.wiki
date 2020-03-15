@@ -6,7 +6,7 @@ Now meeting at 3:50pm, online only:
 Join from PC, Mac, Linux, iOS or Android: [https://tennessee.zoom.us/j/4017029329](https://tennessee.zoom.us/j/4017029329)
 
 Or iPhone one-tap (US Toll):  +16468769923,4017029329#  or +13126266799,4017029329# 
-
+```
 Or Telephone:
     Dial:
     +1 646 876 9923 (US Toll)
@@ -18,7 +18,7 @@ Or Telephone:
     400 669 9381 (CN Toll Free)
     Meeting ID: 401 702 9329
     International numbers available: https://tennessee.zoom.us/u/awrCSyi1O
-
+```
 
 Links:
 * [Syllabus](https://github.com/mestato/EPP604/blob/master/EPP604-2020syllabusv2.pdf)

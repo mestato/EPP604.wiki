@@ -1,7 +1,23 @@
 Welcome to the EPP604 wiki!
 
 
-Now meeting at 3:50pm.
+Now meeting at 3:50pm, online only:
+
+Join from PC, Mac, Linux, iOS or Android: [https://tennessee.zoom.us/j/4017029329](https://tennessee.zoom.us/j/4017029329)
+
+Or iPhone one-tap (US Toll):  +16468769923,4017029329#  or +13126266799,4017029329# 
+
+Or Telephone:
+    Dial:
+    +1 646 876 9923 (US Toll)
+    +1 312 626 6799 (US Toll)
+    +1 669 900 6833 (US Toll)
+    +1 253 215 8782 (US Toll)
+    +1 301 715 8592 (US Toll)
+    +1 346 248 7799 (US Toll)
+    400 669 9381 (CN Toll Free)
+    Meeting ID: 401 702 9329
+    International numbers available: https://tennessee.zoom.us/u/awrCSyi1O
 
 
 Links:

@@ -61,7 +61,7 @@ Class – Porath et al. 2019 [RNA editing is abundant and correlates with task p
 SPRING BREAK
 
 ### March 24
-Class – Ahmed
+Class – Mine et al. 2018 [The Defense Phytohormone Signaling Network Enables Rapid, High-Amplitude Transcriptional Reprogramming during Effector-Triggered Immunity](http://www.plantcell.org/content/30/6/1199) - Ahmed
 
 ### March 31
 NO CLASS

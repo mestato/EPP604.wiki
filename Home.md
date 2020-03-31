@@ -71,7 +71,7 @@ Class – Stephen
 (Meg Out)
 
 ### April 14
-Class – Ben
+Class – Haidan et al 2018 [Pre-reproductive stress and fluoxetine treatment in rats affect offspring A-to-I RNA editing, gene expression and social behavior](https://academic.oup.com/eep/article/4/2/dvy021/5068337) - Ben
 
 ### April 21
 Class – Chen

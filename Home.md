@@ -67,8 +67,7 @@ Class – Mine et al. 2018 [The Defense Phytohormone Signaling Network Enables R
 NO CLASS
 
 ### April 7 
-Class – Stephen
-(Meg Out)
+Class – Ding et al 2019 [Clustering analysis of microRNA and mRNA expression data from TCGA using maximum edge-weighted matching algorithms](https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-019-0562-z) - Stephen
 
 ### April 14
 Class – Haidan et al 2018 [Pre-reproductive stress and fluoxetine treatment in rats affect offspring A-to-I RNA editing, gene expression and social behavior](https://academic.oup.com/eep/article/4/2/dvy021/5068337) - Ben

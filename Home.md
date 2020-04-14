@@ -56,6 +56,6 @@ Class – Ding et al 2019 [Clustering analysis of microRNA and mRNA expression d
 Class – Haidan et al 2018 [Pre-reproductive stress and fluoxetine treatment in rats affect offspring A-to-I RNA editing, gene expression and social behavior](https://academic.oup.com/eep/article/4/2/dvy021/5068337) - Ben
 
 ### April 21
-Class – Chen
+Class – Kim et al 2018 [Long noncoding RNA MALAT1 suppresses breast cancer metastasis](https://www.nature.com/articles/s41588-018-0252-3) - Chen 
 
 ### No Exam

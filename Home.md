@@ -89,7 +89,12 @@ Paper -
 ### No Exam
 
 
-## Suggestions
+## Suggestions for how to pick papers
+
+* Does it address the evolution of the genome (not just how the genome works now)?
+* Does it determine or hypothesize about a mechanism for that change?
+* Does it use interesting methods?
+
 
 Yang et al 2019 [Convergent horizontal gene transfer and cross-talk of mobile nucleic acids in parasitic plants](https://www.nature.com/articles/s41477-019-0458-0)
 

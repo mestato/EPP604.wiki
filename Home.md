@@ -1,5 +1,6 @@
 Welcome to the EPP604 wiki!
 
+[[2020 Course]]
 
 Now meeting at 3:55pm, online only. Please see your email for the Zoom link.
 

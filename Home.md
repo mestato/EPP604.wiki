@@ -15,27 +15,27 @@ To Dos:
 * Pick dates to present
 
 ### August 26th (1)
-Presenter - 
+Presenter - Tara
 
 Paper - 
 
 ### September 2nd (2)
-Presenter - 
+Presenter - Beant
 
 Paper - 
 
 ### September 9th (3)
-Presenter - 
+Presenter - Allyson
 
 Paper - 
 
 ### September 16th (4)
-Presenter - 
+Presenter - Matt
 
 Paper - 
 
 ### September 23rd (5)
-Presenter - 
+Presenter - Holly
 
 Paper - 
 
@@ -43,48 +43,45 @@ Paper -
 FALL BREAK - No Class
 
 ### October 7th (6)
-Presenter - 
+Presenter - Trinity
 
 Paper - 
 
 ### October 14th
-Meg out. Class Canceled.
+Meg out. Lead: Postdoc
 
-Presenter - 
+Presenter - Beant
 
 Paper - 
 
 ### October 21st (7)
 Meg out. Lead: Postdoc
 
-Presenter - 
+Presenter - Allyson
 
 Paper - 
 
 ### October 28th (8)
-Presenter - 
+Presenter - Matt
 
 Paper - 
 
 ### November 4th (9)
-Presenter - 
+Presenter - Holly
 
 Paper - 
 
 ### November 11th (10)
-Presenter - 
+Presenter - Trinity
 
 Paper - 
 
 ### November 18th (11)
-Presenter - 
+Presenter - Tara
 
 Paper - 
 
-### November 25th (12)
-Presenter - 
 
-Paper - 
 
 ### No Exam
 

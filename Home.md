@@ -5,6 +5,7 @@ Meeting at 3:00-4:00, online only for now. Please see your email for the Zoom li
 
 Links:
 * [Syllabus](https://github.com/mestato/EPP604/blob/master/EPP604-2021syllabusv1.pdf)
+* [Feedback Form](https://forms.gle/gHgmmsZcuaYdWNHD8) - Fill out for each presenter. 
 
 
 ## Schedule

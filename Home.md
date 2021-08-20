@@ -23,7 +23,7 @@ Paper - Vieira and Rozas, 2011. [Comparative Genomics of the Odorant-Binding and
 ### September 2nd (2)
 Presenter - Beant
 
-Paper - 
+Paper - Crowl, 2019. [Uncovering the genomic signature of ancient introgression between white oak lineages (Quercus)](https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.15842)
 
 ### September 9th (3)
 Presenter - Allyson
@@ -98,7 +98,6 @@ Yang et al 2019 [Convergent horizontal gene transfer and cross-talk of mobile nu
 
 Song et al 2020 [Eight high-quality genomes reveal pan-genome architecture and ecotype differentiation of Brassica napus](https://www.nature.com/articles/s41477-019-0577-7)
 
-Crowl 2019 [Uncovering the genomic signature of ancient introgression between white oak lineages (Quercus)](https://nph.onlinelibrary.wiley.com/doi/10.1111/nph.15842)
 
 Bi 2019 [Temporal genomic contrasts reveal rapid evolutionary responses in an alpine mammal during recent climate change](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008119)
 

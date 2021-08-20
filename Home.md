@@ -15,9 +15,9 @@ To Dos:
 * Pick dates to present
 
 ### August 26th (1)
-Presenter - Tara
+Presenter - Roy
 
-Paper - 
+Paper - Vieira and Rozas, 2011. [Comparative Genomics of the Odorant-Binding and Chemosensory Protein Gene Families across the Arthropoda: Origin and Evolutionary History of the Chemosensory System](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3134979/)
 
 ### September 2nd (2)
 Presenter - Beant

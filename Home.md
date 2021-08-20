@@ -47,39 +47,39 @@ Presenter - Trinity
 
 Paper - 
 
-### October 14th
+### October 14th (7)
 Meg out. Lead: Postdoc
 
 Presenter - Beant
 
 Paper - 
 
-### October 21st (7)
+### October 21st (8)
 Meg out. Lead: Postdoc
 
 Presenter - Allyson
 
 Paper - 
 
-### October 28th (8)
+### October 28th (9)
 Presenter - Matt
 
 Paper - 
 
-### November 4th (9)
+### November 4th (10)
 Presenter - Holly
 
 Paper - 
 
-### November 11th (10)
+### November 11th (11)
 Presenter - Trinity
 
 Paper - 
 
-### November 18th (11)
-Presenter - Tara
+### November 18th (12)
+Presenter - Roy
 
-Paper - 
+Paper - Tria 2021. [Gene Duplications Trace Mitochondria to the Onset of Eukaryote Complexity](https://pubmed.ncbi.nlm.nih.gov/33739376/)
 
 
 

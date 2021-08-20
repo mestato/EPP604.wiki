@@ -15,7 +15,7 @@ To Dos:
 * Pick dates to present
 
 ### August 26th (1)
-Presenter - Roy
+Presenter - Rajeev
 
 Paper - Vieira and Rozas, 2011. [Comparative Genomics of the Odorant-Binding and Chemosensory Protein Gene Families across the Arthropoda: Origin and Evolutionary History of the Chemosensory System](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3134979/)
 
@@ -77,7 +77,7 @@ Presenter - Trinity
 Paper - 
 
 ### November 18th (12)
-Presenter - Roy
+Presenter - Rajeev
 
 Paper - Tria 2021. [Gene Duplications Trace Mitochondria to the Onset of Eukaryote Complexity](https://pubmed.ncbi.nlm.nih.gov/33739376/)
 

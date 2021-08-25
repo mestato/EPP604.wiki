@@ -38,7 +38,7 @@ Paper -
 ### September 23rd (5)
 Presenter - Holly
 
-Paper - 
+Paper - Velasco, 2016. [Evolutionary Genomics of Peach and Almond Domestication]()
 
 ### September 30th
 FALL BREAK - No Class

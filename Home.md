@@ -28,7 +28,8 @@ Paper - Crowl, 2019. [Uncovering the genomic signature of ancient introgression 
 ### September 9th (3)
 Presenter - Allyson
 
-Paper - 
+Paper - Drukewitz, 2019. [Toxins from scratch? Diverse, multimodal gene origins in the predatory robber fly Dasypogon diadema indicate a dynamic venom evolution in dipteran insects](https://academic-oup-com.proxy.lib.utk.edu/gigascience/article/8/7/giz081/5530325)
+
 
 ### September 16th (4)
 Presenter - Matt
@@ -60,7 +61,7 @@ Meg out. Lead: Postdoc
 
 Presenter - Allyson
 
-Paper - 
+Paper - Li, 2021. [Reference-Quality Genomes Reveal the Divergent Evolution of Sea Snakes](https://academic-oup-com.proxy.lib.utk.edu/mbe/advance-article/doi/10.1093/molbev/msab212/6329831)
 
 ### October 28th (9)
 Presenter - Matt

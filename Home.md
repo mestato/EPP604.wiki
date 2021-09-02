@@ -34,7 +34,7 @@ Paper - Drukewitz, 2019. [Toxins from scratch? Diverse, multimodal gene origins 
 ### September 16th (4)
 Presenter - Matt
 
-Paper - 
+Paper - Muller, 2020. [A single gene underlies the dynamic evolution of poplar sex determination](https://www.nature.com/articles/s41477-020-0672-9)
 
 ### September 23rd (5)
 Presenter - Holly

@@ -47,7 +47,7 @@ FALL BREAK - No Class
 ### October 7th (6)
 Presenter - Trinity
 
-Paper - 
+Paper - Chen, 2021. [A chromosome-level genome assembly of rugged rose (Rosa rugosa) provides insights into its evolution, ecology, and floral characteristics](https://www.nature.com/articles/s41438-021-00594-z)
 
 ### October 14th (7)
 Meg out. Lead: Postdoc

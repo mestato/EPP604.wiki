@@ -54,7 +54,7 @@ Meg out. Lead: Postdoc
 
 Presenter - Beant
 
-Paper - 
+Paper - Christmas, 2018. [Chromosomal inversions associated with environmental adaptation in honeybees](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/mec.14944)
 
 ### October 21st (8)
 Meg out. Lead: Postdoc

@@ -61,7 +61,9 @@ Meg out. Lead: Postdoc
 
 Presenter - Allyson
 
-Paper - Li, 2021. [Reference-Quality Genomes Reveal the Divergent Evolution of Sea Snakes](https://academic-oup-com.proxy.lib.utk.edu/mbe/advance-article/doi/10.1093/molbev/msab212/6329831)
+~~Paper - Li, 2021. [Reference-Quality Genomes Reveal the Divergent Evolution of Sea Snakes](https://academic-oup-com.proxy.lib.utk.edu/mbe/advance-article/doi/10.1093/molbev/msab212/6329831)~~
+
+Paper - Avril 2018.[Asymmetric assortative mating and queen polyandry are linked to a supergene controlling ant social organization](https://onlinelibrary.wiley.com/doi/full/10.1111/mec.14793)
 
 ### October 28th (9)
 Presenter - Matt

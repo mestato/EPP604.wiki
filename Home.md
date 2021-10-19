@@ -73,7 +73,7 @@ Paper -
 ### November 4th (10)
 Presenter - Holly
 
-Paper - 
+Paper - Hamala et al 2021 [Genomic structural variants constrain and facilitate adaptation in natural populations of Theobroma cacao, the chocolate tree](https://www.pnas.org/content/118/35/e2102914118)
 
 ### November 11th (11)
 Presenter - Trinity

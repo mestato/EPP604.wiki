@@ -78,7 +78,7 @@ Paper - Hamala et al 2021 [Genomic structural variants constrain and facilitate 
 ### November 11th (11)
 Presenter - Trinity
 
-Paper - 
+Paper - Yates et al 2021 [The Ancient Salicoid Genome Duplication Event: A Platform for Reconstruction of De Novo Gene Evolution in Populus trichocarpa](https://academic.oup.com/gbe/article/13/9/evab198/6361598?login=true)
 
 ### November 18th (12)
 Presenter - Rajeev

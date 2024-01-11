@@ -11,32 +11,83 @@ Links:
 
 ## Schedule
 
-### January 22nd
+### January 22 (Class 1) (**Zoom only**)
+
 To Dos:
 * Review syllabus
 * Pick dates to present
 
-### August 26th (1)
+### January 29 (Class 2) (PBB 118)
+
 * Presenter:
 * Paper:
-* Location: 
+
+### February 5 (Class 3) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### February 12 (Class 4) (**Zoom only**)
+
+* Presenter:
+* Paper:
+
+### February 19 (Class 5) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### February 26 (Class 6) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### March 4 (Class 7) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### March 11 (SPRING BREAK)
+
+### March 18 (Class 8) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### March 25 (Class 9) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### April 1 (Class 10) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### April 8 (Class 11) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### April 15 (NO CLASS)
+
+### April 22 (Class 12) (PBB 118)
+
+* Presenter:
+* Paper:
+
+### April 29 (Class 13) (PBB 118)
+
+* Presenter:
+* Paper: 
+
+### May 6 (Class 14) (PBB 118)
+
+* Presenter:
+* Paper: 
 
 ### No Exam
 
-
-## Suggestions for how to pick papers
-
-* Does it address the evolution of the genome (not just how the genome works now)?
-* Does it determine or hypothesize about a mechanism for that change?
-* Does it use interesting methods?
-
-
-Yang et al 2019 [Convergent horizontal gene transfer and cross-talk of mobile nucleic acids in parasitic plants](https://www.nature.com/articles/s41477-019-0458-0)
-
-Song et al 2020 [Eight high-quality genomes reveal pan-genome architecture and ecotype differentiation of Brassica napus](https://www.nature.com/articles/s41477-019-0577-7)
-
-
-Bi 2019 [Temporal genomic contrasts reveal rapid evolutionary responses in an alpine mammal during recent climate change](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008119)
 
 ## Previous Journal Clubs
 * [[2020 Course]]

@@ -16,6 +16,7 @@ Links:
 
 To Dos:
 * Review syllabus
+* Go over review papers
 * Pick dates to present
 
 ### January 29 (Class 2) (PBB 118)

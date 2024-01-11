@@ -5,7 +5,7 @@ Meeting at 1:00-2:00, usually in PBB 118, see below.
 [Zoom link](https://tennessee.zoom.us/j/88127664527)
 
 Links:
-* [Syllabus](https://github.com/mestato/EPP604/blob/master/EPP604-2021syllabusv1.pdf)
+* [Syllabus](https://docs.google.com/document/d/12L1WCONsfQA87A8UsGZheZbSptAsNkm0/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
 * [Feedback Form](https://forms.gle/gHgmmsZcuaYdWNHD8) - Fill out for each presenter. 
 
 

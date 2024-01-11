@@ -12,7 +12,7 @@ Links:
 
 ## Schedule
 
-### January 22 (Class 1) (**Zoom only**)
+### January 22 (Class 1) (PBB 118)
 
 To Dos:
 * Review syllabus

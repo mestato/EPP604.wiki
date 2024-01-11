@@ -2,8 +2,7 @@ Welcome to the EPP604 wiki!
 
 Meeting at 1:00-2:00, usually in PBB 118, see below. 
 
-[Zoom link]()
-
+[Zoom link](https://tennessee.zoom.us/j/88127664527)
 
 Links:
 * [Syllabus](https://github.com/mestato/EPP604/blob/master/EPP604-2021syllabusv1.pdf)

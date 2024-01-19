@@ -14,15 +14,14 @@ Links:
 
 ### January 22 (Class 1) (PBB 118)
 
+OFF FOR SNOW.
+
+### January 29 (Class 2) (PBB 118)
+
 To Dos:
 * Review syllabus
 * Go over review paper: Sherman & Salzberg 2020 [Pan-genomics in the human genome era](https://www.nature.com/articles/s41576-020-0210-7)
 * Pick dates to present
-
-### January 29 (Class 2) (PBB 118)
-
-* Presenter:
-* Paper:
 
 ### February 5 (Class 3) (PBB 118)
 

@@ -12,77 +12,77 @@ Links:
 
 ## Schedule
 
-### January 22 (Class 1) (PBB 118)
+### January 22 (PBB 118)
 
 OFF FOR SNOW.
 
-### January 29 (Class 2) (PBB 118)
+### January 29 (Class 1) (PBB 118)
 
 To Dos:
 * Review syllabus
 * Go over review paper: Sherman & Salzberg 2020 [Pan-genomics in the human genome era](https://www.nature.com/articles/s41576-020-0210-7)
 * Pick dates to present
 
-### February 5 (Class 3) (PBB 118)
+### February 5 (Class 2) (PBB 118)
 
 * Presenter:
 * Paper:
 
-### February 12 (Class 4) (**Zoom only**)
+### February 12 (Class 3) (**Zoom only**)
 
 * Presenter:
 * Paper:
 
-### February 19 (Class 5) (PBB 118)
+### February 19 (Class 4) (PBB 118)
 
 * Presenter:
 * Paper:
 
-### February 26 (Class 6) (PBB 118)
+### February 26 (Class 5) (PBB 118)
 
 * Presenter:
 * Paper:
 
-### March 4 (Class 7) (PBB 118)
+### March 4 (Class 6) (PBB 118)
 
 * Presenter:
 * Paper:
 
 ### March 11 (SPRING BREAK)
 
-### March 18 (Class 8) (PBB 118)
+### March 18 (Class 7) (PBB 118)
 
 * Presenter:
 * Paper:
 
-### March 25 (Class 9) (PBB 118)
+### March 25 (Class 8) (PBB 118)
 
 * Presenter:
 * Paper:
 
-### April 1 (Class 10) (PBB 118)
+### April 1 (Class 9) (PBB 118)
 
 * Presenter:
 * Paper:
 
-### April 8 (Class 11) (PBB 118)
+### April 8 (Class 10) (PBB 118)
 
 * Presenter:
 * Paper:
 
 ### April 15 (NO CLASS)
 
-### April 22 (Class 12) (PBB 118)
+### April 22 (Class 11) (PBB 118)
 
 * Presenter:
 * Paper:
 
-### April 29 (Class 13) (PBB 118)
+### April 29 (Class 12) (PBB 118)
 
 * Presenter:
 * Paper: 
 
-### May 6 (Class 14) (PBB 118)
+### May 6 (Class 13) (PBB 118)
 
 * Presenter:
 * Paper: 

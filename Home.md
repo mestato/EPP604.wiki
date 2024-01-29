@@ -25,44 +25,44 @@ To Dos:
 
 ### February 5 (Class 2) (PBB 118)
 
-* Presenter:
+* Presenter: Meaghan Adler
 * Paper:
 
 ### February 12 (Class 3) (**Zoom only**)
 
-* Presenter:
+* Presenter: Shade Niece
 * Paper:
 
 ### February 19 (Class 4) (PBB 118)
 
-* Presenter:
+* Presenter: Cheng Chen
 * Paper:
 
 ### February 26 (Class 5) (PBB 118)
 
-* Presenter:
+* Presenter: Zane Smith
 * Paper:
 
 ### March 4 (Class 6) (PBB 118)
 
-* Presenter:
+* Presenter: Allyson Dekovitch
 * Paper:
 
 ### March 11 (SPRING BREAK)
 
 ### March 18 (Class 7) (PBB 118)
 
-* Presenter:
+* Presenter: Emily Bowden
 * Paper:
 
 ### March 25 (Class 8) (PBB 118)
 
-* Presenter:
+* Presenter: Katelyn Houghton
 * Paper:
 
 ### April 1 (Class 9) (PBB 118)
 
-* Presenter:
+* Presenter: Turner Jackson
 * Paper:
 
 ### April 8 (Class 10) (PBB 118)

@@ -20,13 +20,13 @@ OFF FOR SNOW.
 
 To Dos:
 * Review syllabus
-* Go over review paper: Sherman & Salzberg 2020 [Pan-genomics in the human genome era](https://www.nature.com/articles/s41576-020-0210-7)
+* Go over review paper: Sherman & Salzberg 2020. [Pan-genomics in the human genome era](https://www.nature.com/articles/s41576-020-0210-7)
 * Pick dates to present
 
 ### February 5 (Class 2) (PBB 118)
 
 * Presenter: Meaghan Adler
-* Paper:
+* Paper: McCarthy & Fitzpatrick 2019. [Pan-genome analyses of model fungal species](https://doi.org/10.1099/mgen.0.000243)
 
 ### February 12 (Class 3) (**Zoom only**)
 

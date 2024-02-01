@@ -41,7 +41,7 @@ To Dos:
 ### February 26 (Class 5) (PBB 118)
 
 * Presenter: Zane Smith
-* Paper:
+* Paper: Gordon et al. 2020. [Gradual polyploid genome evolution revealed by pan-genomic analysis of Brachypodium hybridum and its diploid progenitors](https://www-nature-com.utk.idm.oclc.org/articles/s41467-020-17302-5)
 
 ### March 4 (Class 6) (PBB 118)
 

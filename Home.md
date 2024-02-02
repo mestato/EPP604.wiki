@@ -31,7 +31,7 @@ To Dos:
 ### February 12 (Class 3) (**Zoom only**)
 
 * Presenter: Shade Niece
-* Paper:
+* Paper: Drott et al. 2023. [Pangenomics of the death cap mushroom Amanita phalloides, and of Agaricales, reveals dynamic evolution of toxin genes in an invasive range](https://www.nature.com/articles/s41396-023-01432-x#Sec19)
 
 ### February 19 (Class 4) (PBB 118)
 

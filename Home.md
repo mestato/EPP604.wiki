@@ -36,7 +36,7 @@ To Dos:
 ### February 19 (Class 4) (PBB 118)
 
 * Presenter: Cheng Chen
-* Paper:
+* Paper: Garrisona nd Guarracino 2023. [Unbiased pangenome graphs](https://academic.oup.com/bioinformatics/article/39/1/btac743/6854971)
 
 ### February 26 (Class 5) (PBB 118)
 

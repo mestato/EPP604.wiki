@@ -46,7 +46,7 @@ To Dos:
 ### March 4 (Class 6) (PBB 118)
 
 * Presenter: Allyson Dekovitch
-* Paper:
+* Paper: Li et al. 2023 [Pan-genome analysis highlights the role of structural variation in the evolution and environmental adaptation of Asian honeybees](https://onlinelibrary.wiley.com/doi/abs/10.1111/1755-0998.13905?casa_token=hE3qUzr7TX4AAAAA%3A4nteLmoo6UUQaBw_0OKfqfh-LOLGAne7Udz8zEnXGq6isCz96TS1Wng6GBKQ0yrCj-lUKw0Khh6DNRQ)
 
 ### March 11 (SPRING BREAK)
 

@@ -62,7 +62,7 @@ To Dos:
 
 ### April 1 (Class 9) (PBB 118)
 
-* Presenter: Turner Jackson
+* Presenter: Jackson Turner 
 * Paper:
 
 ### April 8 (Class 10) (PBB 118)

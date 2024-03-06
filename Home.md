@@ -53,7 +53,7 @@ To Dos:
 ### March 18 (Class 7) (PBB 118)
 
 * Presenter: Emily Bowden
-* Paper:
+* Paper: Delmont and Eren. 2018 [Linking pangenomes and metagenomes: the Prochlorococcus metapangenome](https://peerj.com/articles/4320/?ref=https://githubhelp.com)
 
 ### March 25 (Class 8) (PBB 118)
 

@@ -58,7 +58,7 @@ To Dos:
 ### March 25 (Class 8) (PBB 118)
 
 * Presenter: Katelyn Houghton
-* Paper:
+* Paper: Cai et al 2023. [Microcystis pangenome reveals cryptic diversity within and across morphospecies](https://www.science.org/doi/10.1126/sciadv.add3783)
 
 ### April 1 (Class 9) (PBB 118)
 

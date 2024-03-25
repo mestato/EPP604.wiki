@@ -63,28 +63,28 @@ To Dos:
 ### April 1 (Class 9) (PBB 118)
 
 * Presenter: Jackson Turner 
-* Paper:
+* Paper: Karkouri et al 2022. [Genomic evolution and adaptation of arthropod-associated Rickettsia](https://www.nature.com/articles/s41598-022-07725-z)
 
 ### April 8 (Class 10) (PBB 118)
 
-* Presenter:
+* Presenter: Katelyn & Emily
 * Paper:
 
 ### April 15 (NO CLASS)
 
 ### April 22 (Class 11) (PBB 118)
 
-* Presenter:
+* Presenter: Meaghan, Shade and Zane
 * Paper:
 
 ### April 29 (Class 12) (PBB 118)
 
-* Presenter:
+* Presenter: Allyson & Jackson
 * Paper: 
 
 ### May 6 (Class 13) (PBB 118)
 
-* Presenter:
+* Presenter: Cheng and Patrick (and Ryan and Beant, citrus group from Meg's lab)
 * Paper: 
 
 ### No Exam

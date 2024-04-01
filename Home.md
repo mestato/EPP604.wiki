@@ -68,7 +68,7 @@ To Dos:
 ### April 8 (Class 10) (PBB 118)
 
 * Presenter: Katelyn & Emily
-* Paper:
+* Paper: Maistrenko 2020 [Disentangling the impact of environmental and phylogenetic constraints on prokaryotic within-species diversity](https://pubmed.ncbi.nlm.nih.gov/32047279/)
 
 ### April 15 (NO CLASS)
 

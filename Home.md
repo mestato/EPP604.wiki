@@ -75,7 +75,7 @@ To Dos:
 ### April 22 (Class 11) (PBB 118)
 
 * Presenter: Meaghan, Shade and Zane
-* Paper:
+* Paper: Contreras-Moreira 2023. [GET_PANGENES: calling pangenes from plant genome alignments confirms presence-absence variation](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-023-03071-z)
 
 ### April 29 (Class 12) (PBB 118)
 

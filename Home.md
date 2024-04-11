@@ -80,7 +80,7 @@ To Dos:
 ### April 29 (Class 12) (PBB 118)
 
 * Presenter: Allyson & Jackson
-* Paper: 
+* Paper: [High-resolution silkworm pan-genome provides genetic insights into artificial selection and ecological adaptation](https://www.nature.com/articles/s41467-022-33366-x#Sec11)
 
 ### May 6 (Class 13) (PBB 118)
 

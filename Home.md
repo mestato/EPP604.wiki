@@ -85,7 +85,7 @@ To Dos:
 ### May 6 (Class 13) (PBB 118)
 
 * Presenter: Cheng and Patrick (and Ryan and Beant, citrus group from Meg's lab)
-* Paper: 
+* Paper: [A draft human pangenome reference](https://www.nature.com/articles/s41586-023-05896-x)
 
 ### No Exam
 

@@ -1,13 +1,23 @@
 Welcome to the EPP604 wiki!
 
-Meeting Monday at 1:00-2:00, usually in PBB 118, see below. 
+Meeting Friday at 10:20-11:10, ANR 124.
+
+* Aug 22nd
+* Aug 29th - Meg Out, Class Canceled
+* Sept 5
+* Sept 12
+* Sept 19
+* Sept 26
+* Oct 3
+* Oct 10 - Meg Out, Class Canceled
+* Oct 17
+* Oct 24
+* Oct 31
+* Nov 7
+* Nov 14 
+* Nov 21
 
 
-
-Links:
-* [Zoom](https://tennessee.zoom.us/j/88127664527)
-* [Syllabus](https://docs.google.com/document/d/12L1WCONsfQA87A8UsGZheZbSptAsNkm0/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
-* [Feedback Form](https://forms.gle/JBjuPjv1di64NTpu9) - Fill out for each presenter. 
 
 
 

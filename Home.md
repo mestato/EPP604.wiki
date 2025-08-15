@@ -93,3 +93,4 @@ To Dos:
 ## Previous Journal Clubs
 * [[2020 Course]]
 * [[2021 Course]]
+* [[2024 Course]]

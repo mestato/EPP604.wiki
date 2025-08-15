@@ -1,8 +1,10 @@
 Welcome to the EPP604 wiki!
 
+[Syllabus](https://docs.google.com/document/d/1xFjoZI_Tom9LVVCXhnS9Nm2FDB6D3S_G/edit?usp=sharing&ouid=117671002449312371819&rtpof=true&sd=true)
+
 Meeting Friday at 10:20-11:10, ANR 124.
 
-* Aug 22nd
+* Aug 22nd - Syllabus and Planning
 * Aug 29th - Meg Out, Class Canceled
 * Sept 5
 * Sept 12

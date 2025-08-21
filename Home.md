@@ -24,6 +24,7 @@ Meeting Friday at 10:20-11:10, ANR 124.
 * Hickey 2024 [Pangenome graph construction from genome alignments with Minigraph-Cactus](https://www.nature.com/articles/s41587-023-01793-w)
 * Paten 2018 [Superbubbles, Ultrabubbles, and Cacti](https://pubmed.ncbi.nlm.nih.gov/29461862/)
 * [Almost everything recently published by Eric Garrison...](https://scholar.google.com/citations?hl=en&user=d5TKoncAAAAJ&sortby=pubdate&view_op=list_works&citft=1&email_for_op=mestato%40gmail.com&gmla=AH8HC4yN27fYnXe5hXfvtgDCp3Ptn2LBhURJ4jpsHxkZEPA81hnueF5M98m-kd81dos-jEsZzj6wsKYD1D0vj8PoTmHDSqXUkz5W01moNsQ0dorNRyODuroyqvsl6A3NlNQCcaHnVinv_Wh8DHz9tiqZoOu_jWW87oz1lA-e5psn_PVE3LPh9Crs75_h4TgWcPkIoFaRBheHY30AY6pUHExbmCBze3C8VSTFvJWHQ8M)
+* [and Glenn Hickey...](https://scholar.google.com/citations?hl=en&user=YM0669QAAAAJ&view_op=list_works&sortby=pubdate)
 
 
 

@@ -6,9 +6,9 @@ Meeting Friday at 10:20-11:10, ANR 124.
 
 * Aug 22nd - Syllabus and Planning
 * Aug 29th - Meg Out, Class Canceled
-* Sept 5
-* Sept 12
-* Sept 19
+* Sept 5 - Patrick
+* Sept 12 - Zane
+* Sept 19 - Peter
 * Sept 26
 * Oct 3
 * Oct 10 - Meg Out, Class Canceled

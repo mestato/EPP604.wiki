@@ -8,7 +8,7 @@ Meeting Friday at 10:20-11:10, ANR 124.
 * Aug 29th - Meg Out, Class Canceled
 * Sept 5 - Patrick
 
-Hickey et al 2024. [Pangenome graph construction from genome alignments with Minigraph-Cactus](https://www.nature.com/articles/s41587-023-01793-w)
+  * Hickey et al 2024. [Pangenome graph construction from genome alignments with Minigraph-Cactus](https://www.nature.com/articles/s41587-023-01793-w)
 
 * Sept 12 - Zane
 * Sept 19 - Peter

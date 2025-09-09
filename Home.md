@@ -11,7 +11,9 @@ Meeting Friday at 10:20-11:10, ANR 124.
   * Hickey et al 2024. [Pangenome graph construction from genome alignments with Minigraph-Cactus](https://www.nature.com/articles/s41587-023-01793-w)
 
 * Sept 12 - Zane
+  * Garrison et al 2024. [Building pangenome graphs](https://www.nature.com/articles/s41592-024-02430-3)
 * Sept 19 - Peter
+  
 * Sept 26
 * Oct 3
 * Oct 10 - Meg Out, Class Canceled

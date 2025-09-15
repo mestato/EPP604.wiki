@@ -13,6 +13,7 @@ Meeting Friday at 10:20-11:10, ANR 124.
 * Sept 12 - Zane
   * Garrison et al 2024. [Building pangenome graphs](https://www.nature.com/articles/s41592-024-02430-3)
 * Sept 19 - Peter
+  * Aylward et al., 2023. [PanKmer: k-mer-based and reference-free pangenome analysis](https://doi.org/10.1093/bioinformatics/btad621)
   
 * Sept 26
 * Oct 3
